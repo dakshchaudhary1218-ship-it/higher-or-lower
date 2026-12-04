@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Higher or Lower</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="welcome game-title">Welcome to</p>
+    <h1 class="game-title">Higher or Lower</h1>
+
+    <a class="page-link" href="instructions.html">How to play</a>
+
+    <div class="scores">
+      <span>You <b id="player-score">0</b> wins</span>
+      <span>Computer <b id="computer-score">0</b> wins</span>
+    </div>
+
+    <div id="setup">
+      <form id="start-form">
+        <label for="secret">Pick a number for the computer</label>
+        <div class="row">
+          <input id="secret" type="number" min="0" max="100" step="1" required placeholder="0 to 100">
+          <button>Start</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="game" hidden>
+      <div class="guess-count">
+        <span>You <b id="player-count">0 / 20</b></span>
+        <span>Computer <b id="computer-count">0 / 20</b></span>
+      </div>
+      <p id="hint" aria-live="polite"></p>
+      <form id="guess-form">
+        <label for="guess">Your guess</label>
+        <div class="row">
+          <input id="guess" type="number" min="0" max="100" step="1" required placeholder="0 to 100">
+          <button>Guess</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="result" hidden>
+      <h2 id="result-text"></h2>
+      <p id="answer"></p>
+      <button id="again" type="button">Play again</button>
+    </div>
+  </main>
+</body>
+</html>

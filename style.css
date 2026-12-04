@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  color: #2b241d;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.4;
+  text-align: center;
+  background: url("assets/game-background.jpg") center / cover fixed;
+}
+
+main {
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 40px;
+}
+
+.game-title {
+  margin: 0 0 24px;
+  font-size: clamp(24px, 8vw, 40px);
+  font-weight: 700;
+  text-shadow: 0 1px rgba(255, 255, 255, .55);
+  text-decoration: underline;
+  text-decoration-color: #9a642e;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+  white-space: nowrap;
+}
+
+.welcome.game-title {
+  margin-bottom: 2px;
+}
+
+.page-link {
+  display: inline-block;
+  margin: 0 0 24px;
+  padding: 10px 14px;
+  border: 1px solid #493b2c;
+  border-radius: 3px;
+  background: #493b2c;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.page-link:hover {
+  background: #362b20;
+  transform: translateY(-1px);
+}
+
+:focus-visible {
+  outline: 2px solid #9a642e;
+  outline-offset: 3px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+input,
+button {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid #493b2c;
+  border-radius: 3px;
+  font: inherit;
+}
+
+input {
+  width: 190px;
+  color: #2b241d;
+  background: rgba(255, 255, 255, .85);
+}
+
+input::placeholder {
+  color: #695f53;
+}
+
+button {
+  color: white;
+  background: #493b2c;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+button:hover {
+  background: #362b20;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.scores,
+.guess-count {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+.scores {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  justify-content: flex-end;
+  margin: 0;
+  gap: 20px;
+  font-size: 16px;
+}
+
+.scores b,
+.guess-count b {
+  margin-left: 6px;
+}
+
+.scores b {
+  color: #84531f;
+}
+
+.guess-count {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(73, 59, 44, .3);
+  font-size: 16px;
+}
+
+#hint {
+  min-height: 24px;
+  margin: 0 0 16px;
+  color: #68451f;
+  font-weight: 600;
+}
+
+#answer {
+  margin: 0 0 16px;
+}
+
+.instructions {
+  max-width: 420px;
+  margin: 0 auto 24px;
+  padding-left: 24px;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.instructions li + li {
+  margin-top: 18px;
+}
+
+[hidden] {
+  display: none;
+}
+
+@media (max-width: 360px) {
+  .scores {
+    top: 10px;
+    right: 10px;
+    gap: 12px;
+    font-size: 14px;
+  }
+
+  .row input {
+    min-width: 0;
+  }
+}
